@@ -1,3 +1,5 @@
 Ejercicio de git - versión 2
 
 Autor: Juan Pablo Fernández
+
+Fecha: 30/04/2026
